@@ -114,8 +114,8 @@ f1_pitwall_suite/
 
 ### 1. Clone the Repository
 ```bash
-git clone https://github.com/navneetprasad/f1-pitwall-strategy-suite.git
-cd f1-pitwall-strategy-suite
+git clone https://github.com/navneetprasad/F1_Pitwall_Suite.git
+cd F1_Pitwall_Suite
 ```
 
 ### 2. Install Dependencies
